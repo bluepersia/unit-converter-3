@@ -1,0 +1,61 @@
+.unit-conv {
+  text-align: center;
+  max-width: 39.28rem;
+}
+
+.unit-conv__head {
+  background-color: var(--color-purple);
+  padding: 2.28rem 0;
+  color: var(--color-white);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.unit-conv__title {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 2.2rem;
+}
+
+.unit-conv__input {
+  background-color: transparent;
+  border: solid 2px var(--color-light-purple);
+  padding: 1rem;
+  text-align: center;
+  font-family: inherit;
+  color: var(--color-white);
+  font-size: 4.14rem;
+  font-weight: 800;
+  max-width: 9rem;
+  margin-bottom: 1.78rem;
+}
+
+.unit-conv__output {
+  background-color: var(--color-dark-gray);
+  padding: 2.57rem 1.78rem;
+}
+
+.unit-conv__output-list {
+  list-style: none;
+  padding-left: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2.64rem;
+}
+
+.unit-conv__output-group {
+  padding-top: 2.28rem;
+  padding-bottom: 1.35rem;
+  background-color: var(--color-dark-gray-2);
+}
+
+.unit-conv__group-title {
+  color: var(--color-lighter-purple);
+  font-weight: 600;
+  font-size: 1.42rem;
+  margin-bottom: 0.64rem;
+}
+.unit-conv__group-content {
+  color: var(--color-white);
+}
