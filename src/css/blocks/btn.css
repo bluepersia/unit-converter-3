@@ -1,0 +1,16 @@
+.btn {
+  font-size: 1.14rem;
+  padding: 0.64rem 2rem;
+  background-color: var(--color-white);
+  color: var(--color-gray);
+  border-radius: 0.31rem;
+  border: none;
+  cursor: pointer;
+  transition: all 300ms;
+}
+
+.btn:hover,
+.btn:focus {
+  background-color: var(--color-gray);
+  color: var(--color-white);
+}
