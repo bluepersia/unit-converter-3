@@ -1,0 +1,33 @@
+*,
+::before,
+::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 14px;
+}
+
+:root {
+  --color-white: rgba(255, 255, 255, 1);
+  --color-light-purple: rgba(178, 149, 255, 1);
+  --color-purple: rgba(105, 67, 255, 1);
+  --color-lighter-purple: rgba(204, 193, 255, 1);
+  --color-gray: rgba(61, 61, 61, 1);
+  --color-dark-gray: rgba(31, 41, 55, 1);
+  --color-dark-gray-2: rgba(39, 53, 73, 1);
+
+  --font-inter: "Inter", sans-serif;
+}
+
+body {
+  font-family: var(--font-inter);
+}
+
+img,
+input,
+button {
+  display: block;
+}
